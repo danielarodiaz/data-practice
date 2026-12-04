@@ -1,0 +1,1 @@
+# Lógica para hablar con la API de CoinGecko

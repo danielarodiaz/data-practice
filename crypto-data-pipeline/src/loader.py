@@ -1,0 +1,1 @@
+# Lógica para guardar en disco y en PostgreSQL

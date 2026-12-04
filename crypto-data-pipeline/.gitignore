@@ -1,0 +1,6 @@
+# Ignora .env, __pycache__, datos locales, venv, etc.
+.env
+venv/
+.venv/
+__pycache__/
+data/raw/*
